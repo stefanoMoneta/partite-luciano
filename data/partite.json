@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-11-29T04:30:17+01:00",
+  "updatedAt": "2026-11-29T17:06:48+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-11-29",
@@ -14,7 +14,7 @@
       "home": "Udinese",
       "away": "Fiorentina",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899523",
@@ -23,7 +23,7 @@
       "home": "Modena",
       "away": "Padova",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874992",
@@ -32,7 +32,7 @@
       "home": "Sassuolo",
       "away": "Napoli",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899520",
@@ -41,7 +41,7 @@
       "home": "Sudtirol",
       "away": "Mantova",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899521",
