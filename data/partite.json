@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-11-29T17:06:48+01:00",
+  "updatedAt": "2026-11-29T20:03:25+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-11-29",
@@ -50,7 +50,7 @@
       "home": "Sampdoria",
       "away": "Cremonese",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874769",
@@ -59,7 +59,7 @@
       "home": "Roma",
       "away": "Monza",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899529",
@@ -68,7 +68,7 @@
       "home": "Arezzo",
       "away": "Pisa",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401874994",
