@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-11-29T20:03:25+01:00",
+  "updatedAt": "2026-11-29T22:59:23+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-11-29",
@@ -68,7 +68,7 @@
       "home": "Arezzo",
       "away": "Pisa",
       "competition": "Serie B",
-      "status": "STATUS_FIRST_HALF"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874994",
@@ -77,7 +77,7 @@
       "home": "Como",
       "away": "Juventus",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875095",
