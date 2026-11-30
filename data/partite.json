@@ -1,84 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-11-29T22:59:23+01:00",
+  "updatedAt": "2026-11-30T02:01:00+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-11-29",
-    "to": "2026-12-05"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
   "matches": [
-    {
-      "id": "espn-401875031",
-      "date": "2026-11-29",
-      "time": "12:30",
-      "home": "Udinese",
-      "away": "Fiorentina",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899523",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "home": "Modena",
-      "away": "Padova",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874992",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "home": "Sassuolo",
-      "away": "Napoli",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899520",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "home": "Sudtirol",
-      "away": "Mantova",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899521",
-      "date": "2026-11-29",
-      "time": "17:15",
-      "home": "Sampdoria",
-      "away": "Cremonese",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874769",
-      "date": "2026-11-29",
-      "time": "18:00",
-      "home": "Roma",
-      "away": "Monza",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899529",
-      "date": "2026-11-29",
-      "time": "19:30",
-      "home": "Arezzo",
-      "away": "Pisa",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874994",
-      "date": "2026-11-29",
-      "time": "20:45",
-      "home": "Como",
-      "away": "Juventus",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401875095",
       "date": "2026-11-30",
@@ -221,6 +149,87 @@
       "home": "Napoli",
       "away": "Lecce",
       "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875017",
+      "date": "2026-12-06",
+      "time": "12:30",
+      "home": "Genoa",
+      "away": "Torino",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899519",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "home": "Avellino",
+      "away": "Sudtirol",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899517",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "home": "Cremonese",
+      "away": "Catanzaro",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875029",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899516",
+      "date": "2026-12-06",
+      "time": "17:15",
+      "home": "Verona",
+      "away": "Palermo",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875006",
+      "date": "2026-12-06",
+      "time": "18:00",
+      "home": "Juventus",
+      "away": "Udinese",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899510",
+      "date": "2026-12-06",
+      "time": "19:30",
+      "home": "Entella",
+      "away": "Empoli",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874995",
+      "date": "2026-12-06",
+      "time": "20:45",
+      "home": "Milan",
+      "away": "Parma",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899506",
+      "date": "2026-12-08",
+      "time": "15:00",
+      "home": "Carrarese",
+      "away": "Pisa",
+      "competition": "Serie B",
       "status": "STATUS_SCHEDULED"
     }
   ]
