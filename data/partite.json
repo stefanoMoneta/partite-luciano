@@ -1,21 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-01T12:30:52+01:00",
+  "updatedAt": "2026-12-02T05:11:57+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
   "matches": [
-    {
-      "id": "espn-401912257",
-      "date": "2026-12-01",
-      "time": "21:00",
-      "home": "Inter",
-      "away": "Genoa",
-      "competition": "Coppa Italia",
-      "status": "STATUS_SCHEDULED"
-    },
     {
       "id": "espn-401912495",
       "date": "2026-12-02",
@@ -215,11 +206,47 @@
       "status": "STATUS_SCHEDULED"
     },
     {
+      "id": "espn-401899507",
+      "date": "2026-12-08",
+      "time": "12:30",
+      "home": "Benevento",
+      "away": "Padova",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
       "id": "espn-401899506",
       "date": "2026-12-08",
       "time": "15:00",
       "home": "Carrarese",
       "away": "Pisa",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899502",
+      "date": "2026-12-08",
+      "time": "15:00",
+      "home": "Vicenza",
+      "away": "Mantova",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899508",
+      "date": "2026-12-08",
+      "time": "17:15",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899500",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "home": "Sampdoria",
+      "away": "Modena",
       "competition": "Serie B",
       "status": "STATUS_SCHEDULED"
     }
