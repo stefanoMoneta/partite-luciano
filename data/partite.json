@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-03T21:02:01+01:00",
+  "updatedAt": "2026-12-03T22:59:22+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-03",
@@ -14,7 +14,7 @@
       "home": "Juventus",
       "away": "Sassuolo",
       "competition": "Coppa Italia",
-      "status": "STATUS_FIRST_HALF"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899511",
