@@ -1,21 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-02T19:00:52+01:00",
+  "updatedAt": "2026-12-03T09:50:35+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-02",
-    "to": "2026-12-08"
+    "from": "2026-12-03",
+    "to": "2026-12-09"
   },
   "matches": [
-    {
-      "id": "espn-401912495",
-      "date": "2026-12-02",
-      "time": "21:00",
-      "home": "Como",
-      "away": "Cremonese",
-      "competition": "Coppa Italia",
-      "status": "STATUS_SCHEDULED"
-    },
     {
       "id": "espn-401912261",
       "date": "2026-12-03",
@@ -247,6 +238,51 @@
       "time": "19:30",
       "home": "Sampdoria",
       "away": "Modena",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899503",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "home": "Verona",
+      "away": "Avellino",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899509",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899505",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "home": "Catanzaro",
+      "away": "Entella",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899504",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899501",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "home": "Palermo",
+      "away": "Cremonese",
       "competition": "Serie B",
       "status": "STATUS_SCHEDULED"
     }
