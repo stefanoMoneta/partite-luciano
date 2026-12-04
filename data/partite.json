@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-04T16:46:00+01:00",
+  "updatedAt": "2026-12-04T20:38:39+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-04",
@@ -14,7 +14,7 @@
       "home": "Pisa",
       "away": "Sampdoria",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401874984",
