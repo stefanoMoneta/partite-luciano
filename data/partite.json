@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-05T05:05:14+01:00",
+  "updatedAt": "2026-12-05T17:14:24+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-05",
@@ -14,7 +14,7 @@
       "home": "Cesena",
       "away": "Carrarese",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899514",
@@ -23,7 +23,7 @@
       "home": "Mantova",
       "away": "Ascoli",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899513",
@@ -32,7 +32,7 @@
       "home": "Modena",
       "away": "Arezzo",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874975",
@@ -41,7 +41,7 @@
       "home": "Monza",
       "away": "Como",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899512",
