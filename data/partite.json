@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-05T17:14:24+01:00",
+  "updatedAt": "2026-12-05T20:09:14+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-05",
@@ -50,7 +50,7 @@
       "home": "Padova",
       "away": "Vicenza",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875023",
@@ -59,7 +59,7 @@
       "home": "Frosinone",
       "away": "Inter",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899515",
@@ -68,7 +68,7 @@
       "home": "Juve Stabia",
       "away": "Benevento",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401874788",
