@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-06T17:14:24+01:00",
+  "updatedAt": "2026-12-06T20:06:40+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-06",
@@ -50,7 +50,7 @@
       "home": "Verona",
       "away": "Palermo",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875006",
@@ -59,7 +59,7 @@
       "home": "Juventus",
       "away": "Udinese",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899510",
@@ -68,7 +68,7 @@
       "home": "Entella",
       "away": "Empoli",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401874995",
