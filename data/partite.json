@@ -1,84 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-06T23:12:17+01:00",
+  "updatedAt": "2026-12-07T01:50:43+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-06",
-    "to": "2026-12-12"
+    "from": "2026-12-07",
+    "to": "2026-12-13"
   },
   "matches": [
-    {
-      "id": "espn-401875017",
-      "date": "2026-12-06",
-      "time": "12:30",
-      "home": "Genoa",
-      "away": "Torino",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899519",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "home": "Avellino",
-      "away": "Sudtirol",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899517",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "home": "Cremonese",
-      "away": "Catanzaro",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401875029",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899516",
-      "date": "2026-12-06",
-      "time": "17:15",
-      "home": "Verona",
-      "away": "Palermo",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401875006",
-      "date": "2026-12-06",
-      "time": "18:00",
-      "home": "Juventus",
-      "away": "Udinese",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899510",
-      "date": "2026-12-06",
-      "time": "19:30",
-      "home": "Entella",
-      "away": "Empoli",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874995",
-      "date": "2026-12-06",
-      "time": "20:45",
-      "home": "Milan",
-      "away": "Parma",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401875011",
       "date": "2026-12-07",
@@ -265,6 +193,87 @@
       "time": "20:45",
       "home": "Como",
       "away": "Bologna",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875007",
+      "date": "2026-12-13",
+      "time": "12:30",
+      "home": "Lazio",
+      "away": "Roma",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899497",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "home": "Cremonese",
+      "away": "Carrarese",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899490",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "home": "Entella",
+      "away": "Arezzo",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874766",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "home": "Inter",
+      "away": "Torino",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899491",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "home": "Sudtirol",
+      "away": "Verona",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899499",
+      "date": "2026-12-13",
+      "time": "17:15",
+      "home": "Avellino",
+      "away": "Empoli",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874761",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899494",
+      "date": "2026-12-13",
+      "time": "19:30",
+      "home": "Modena",
+      "away": "Catanzaro",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875028",
+      "date": "2026-12-13",
+      "time": "20:45",
+      "home": "Napoli",
+      "away": "Milan",
       "competition": "Serie A",
       "status": "STATUS_SCHEDULED"
     }
