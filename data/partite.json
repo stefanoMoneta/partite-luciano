@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-07T05:01:27+01:00",
+  "updatedAt": "2026-12-07T21:38:46+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-07",
@@ -14,7 +14,7 @@
       "home": "Venezia",
       "away": "Sassuolo",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875107",
@@ -23,7 +23,7 @@
       "home": "Fiorentina",
       "away": "Cagliari",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_HALFTIME"
     },
     {
       "id": "espn-401899507",
