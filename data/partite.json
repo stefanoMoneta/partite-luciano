@@ -1,57 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-08T23:15:48+01:00",
+  "updatedAt": "2026-12-09T02:06:14+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-09",
+    "to": "2026-12-15"
   },
   "matches": [
-    {
-      "id": "espn-401899507",
-      "date": "2026-12-08",
-      "time": "12:30",
-      "home": "Benevento",
-      "away": "Padova",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899506",
-      "date": "2026-12-08",
-      "time": "15:00",
-      "home": "Carrarese",
-      "away": "Pisa",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899502",
-      "date": "2026-12-08",
-      "time": "15:00",
-      "home": "Vicenza",
-      "away": "Mantova",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899508",
-      "date": "2026-12-08",
-      "time": "17:15",
-      "home": "Ascoli",
-      "away": "Juve Stabia",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899500",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "home": "Sampdoria",
-      "away": "Modena",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401899503",
       "date": "2026-12-09",
@@ -275,6 +230,24 @@
       "home": "Juventus",
       "away": "Monza",
       "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401912258",
+      "date": "2026-12-15",
+      "time": "21:00",
+      "home": "Bologna",
+      "away": "Palermo",
+      "competition": "Coppa Italia",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899488",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "home": "Benevento",
+      "away": "Pisa",
+      "competition": "Serie B",
       "status": "STATUS_SCHEDULED"
     }
   ]
