@@ -1,57 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-09T23:13:21+01:00",
+  "updatedAt": "2026-12-10T02:21:29+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
   "matches": [
-    {
-      "id": "espn-401899503",
-      "date": "2026-12-09",
-      "time": "19:00",
-      "home": "Verona",
-      "away": "Avellino",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899509",
-      "date": "2026-12-09",
-      "time": "20:00",
-      "home": "Arezzo",
-      "away": "Cesena",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899505",
-      "date": "2026-12-09",
-      "time": "20:00",
-      "home": "Catanzaro",
-      "away": "Entella",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899504",
-      "date": "2026-12-09",
-      "time": "20:00",
-      "home": "Empoli",
-      "away": "Sudtirol",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899501",
-      "date": "2026-12-09",
-      "time": "20:00",
-      "home": "Palermo",
-      "away": "Cremonese",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401874775",
       "date": "2026-12-11",
@@ -238,6 +193,15 @@
       "time": "21:00",
       "home": "Bologna",
       "away": "Palermo",
+      "competition": "Coppa Italia",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401912251",
+      "date": "2026-12-16",
+      "time": "21:00",
+      "home": "Napoli",
+      "away": "Fiorentina",
       "competition": "Coppa Italia",
       "status": "STATUS_SCHEDULED"
     },
