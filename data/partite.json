@@ -1,21 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-11T12:55:32+01:00",
+  "updatedAt": "2026-12-12T01:19:22+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-11",
-    "to": "2026-12-17"
+    "from": "2026-12-12",
+    "to": "2026-12-18"
   },
   "matches": [
-    {
-      "id": "espn-401874775",
-      "date": "2026-12-11",
-      "time": "20:45",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
-    },
     {
       "id": "espn-401874820",
       "date": "2026-12-12",
@@ -203,6 +194,33 @@
       "home": "Napoli",
       "away": "Fiorentina",
       "competition": "Coppa Italia",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875016",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899484",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "home": "Verona",
+      "away": "Cremonese",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874996",
+      "date": "2026-12-18",
+      "time": "20:45",
+      "home": "Lecce",
+      "away": "Inter",
+      "competition": "Serie A",
       "status": "STATUS_SCHEDULED"
     },
     {
