@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-13T10:54:36+01:00",
+  "updatedAt": "2026-12-13T23:43:08+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-13",
@@ -14,7 +14,7 @@
       "home": "Lazio",
       "away": "Roma",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899497",
@@ -23,7 +23,7 @@
       "home": "Cremonese",
       "away": "Carrarese",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899490",
@@ -32,7 +32,7 @@
       "home": "Entella",
       "away": "Arezzo",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874766",
@@ -41,7 +41,7 @@
       "home": "Inter",
       "away": "Torino",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899491",
@@ -50,7 +50,7 @@
       "home": "Sudtirol",
       "away": "Verona",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899499",
@@ -59,7 +59,7 @@
       "home": "Avellino",
       "away": "Empoli",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874761",
@@ -68,7 +68,7 @@
       "home": "Parma",
       "away": "Fiorentina",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899494",
@@ -77,7 +77,7 @@
       "home": "Modena",
       "away": "Catanzaro",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875028",
@@ -86,7 +86,7 @@
       "home": "Napoli",
       "away": "Milan",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875032",
