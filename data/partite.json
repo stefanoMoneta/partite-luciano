@@ -1,93 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-13T23:43:08+01:00",
+  "updatedAt": "2026-12-14T03:22:44+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "matches": [
-    {
-      "id": "espn-401875007",
-      "date": "2026-12-13",
-      "time": "12:30",
-      "home": "Lazio",
-      "away": "Roma",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899497",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "home": "Cremonese",
-      "away": "Carrarese",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899490",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "home": "Entella",
-      "away": "Arezzo",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874766",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "home": "Inter",
-      "away": "Torino",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899491",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "home": "Sudtirol",
-      "away": "Verona",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899499",
-      "date": "2026-12-13",
-      "time": "17:15",
-      "home": "Avellino",
-      "away": "Empoli",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874761",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899494",
-      "date": "2026-12-13",
-      "time": "19:30",
-      "home": "Modena",
-      "away": "Catanzaro",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401875028",
-      "date": "2026-12-13",
-      "time": "20:45",
-      "home": "Napoli",
-      "away": "Milan",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401875032",
       "date": "2026-12-14",
@@ -238,6 +157,69 @@
       "time": "20:45",
       "home": "Roma",
       "away": "Juventus",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874836",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899486",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "home": "Catanzaro",
+      "away": "Arezzo",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874785",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "home": "Torino",
+      "away": "Cagliari",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875118",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "home": "Venezia",
+      "away": "Monza",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899480",
+      "date": "2026-12-20",
+      "time": "17:15",
+      "home": "Palermo",
+      "away": "Entella",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875045",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "home": "Genoa",
+      "away": "Udinese",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874777",
+      "date": "2026-12-20",
+      "time": "20:45",
+      "home": "Atalanta",
+      "away": "Napoli",
       "competition": "Serie A",
       "status": "STATUS_SCHEDULED"
     },
