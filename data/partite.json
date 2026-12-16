@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-16T18:51:18+01:00",
+  "updatedAt": "2026-12-16T21:11:55+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-16",
@@ -14,7 +14,7 @@
       "home": "Napoli",
       "away": "Fiorentina",
       "competition": "Coppa Italia",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401875016",
