@@ -1,21 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-16T23:28:17+01:00",
+  "updatedAt": "2026-12-17T01:42:09+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
+    "from": "2026-12-17",
+    "to": "2026-12-23"
   },
   "matches": [
-    {
-      "id": "espn-401912251",
-      "date": "2026-12-16",
-      "time": "21:00",
-      "home": "Napoli",
-      "away": "Fiorentina",
-      "competition": "Coppa Italia",
-      "status": "STATUS_FINAL_PEN"
-    },
     {
       "id": "espn-401875016",
       "date": "2026-12-18",
