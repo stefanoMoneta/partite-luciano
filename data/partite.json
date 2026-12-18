@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-18T17:39:16+01:00",
+  "updatedAt": "2026-12-18T20:26:28+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-18",
@@ -14,7 +14,7 @@
       "home": "Frosinone",
       "away": "Lazio",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899484",
