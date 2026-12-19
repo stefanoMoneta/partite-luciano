@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-19T14:01:01+01:00",
+  "updatedAt": "2026-12-19T16:44:13+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-19",
@@ -14,7 +14,7 @@
       "home": "Benevento",
       "away": "Pisa",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401899487",
@@ -23,7 +23,7 @@
       "home": "Carrarese",
       "away": "Avellino",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401899483",
@@ -32,7 +32,7 @@
       "home": "Juve Stabia",
       "away": "Mantova",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401899481",
@@ -41,7 +41,7 @@
       "home": "Padova",
       "away": "Cesena",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401874973",
@@ -50,7 +50,7 @@
       "home": "Sassuolo",
       "away": "Parma",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401899482",
@@ -59,7 +59,7 @@
       "home": "Vicenza",
       "away": "Sudtirol",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401899485",
