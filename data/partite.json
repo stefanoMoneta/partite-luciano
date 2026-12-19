@@ -1,39 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-18T23:34:43+01:00",
+  "updatedAt": "2026-12-19T02:54:52+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
   "matches": [
-    {
-      "id": "espn-401875016",
-      "date": "2026-12-18",
-      "time": "18:30",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899484",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "home": "Verona",
-      "away": "Cremonese",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874996",
-      "date": "2026-12-18",
-      "time": "20:45",
-      "home": "Lecce",
-      "away": "Inter",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401899488",
       "date": "2026-12-19",
