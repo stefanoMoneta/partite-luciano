@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-20T02:42:00+01:00",
+  "updatedAt": "2026-12-20T14:07:45+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-20",
@@ -14,7 +14,7 @@
       "home": "Fiorentina",
       "away": "Bologna",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_SECOND_HALF"
     },
     {
       "id": "espn-401899486",
