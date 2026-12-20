@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-20T16:59:55+01:00",
+  "updatedAt": "2026-12-20T19:58:57+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-20",
@@ -50,7 +50,7 @@
       "home": "Palermo",
       "away": "Entella",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875045",
@@ -59,7 +59,7 @@
       "home": "Genoa",
       "away": "Udinese",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874777",
