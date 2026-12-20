@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-20T14:07:45+01:00",
+  "updatedAt": "2026-12-20T16:59:55+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-20",
@@ -14,7 +14,7 @@
       "home": "Fiorentina",
       "away": "Bologna",
       "competition": "Serie A",
-      "status": "STATUS_SECOND_HALF"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899486",
@@ -23,7 +23,7 @@
       "home": "Catanzaro",
       "away": "Arezzo",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874785",
@@ -32,7 +32,7 @@
       "home": "Torino",
       "away": "Cagliari",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875118",
@@ -41,7 +41,7 @@
       "home": "Venezia",
       "away": "Monza",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899480",
