@@ -1,75 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-20T23:03:19+01:00",
+  "updatedAt": "2026-12-21T02:51:46+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-20",
-    "to": "2026-12-26"
+    "from": "2026-12-21",
+    "to": "2026-12-27"
   },
   "matches": [
-    {
-      "id": "espn-401874836",
-      "date": "2026-12-20",
-      "time": "12:30",
-      "home": "Fiorentina",
-      "away": "Bologna",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899486",
-      "date": "2026-12-20",
-      "time": "15:00",
-      "home": "Catanzaro",
-      "away": "Arezzo",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874785",
-      "date": "2026-12-20",
-      "time": "15:00",
-      "home": "Torino",
-      "away": "Cagliari",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401875118",
-      "date": "2026-12-20",
-      "time": "15:00",
-      "home": "Venezia",
-      "away": "Monza",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899480",
-      "date": "2026-12-20",
-      "time": "17:15",
-      "home": "Palermo",
-      "away": "Entella",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401875045",
-      "date": "2026-12-20",
-      "time": "18:00",
-      "home": "Genoa",
-      "away": "Udinese",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401874777",
-      "date": "2026-12-20",
-      "time": "20:45",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "competition": "Serie A",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401899478",
       "date": "2026-12-26",
@@ -80,11 +17,83 @@
       "status": "STATUS_SCHEDULED"
     },
     {
+      "id": "espn-401899473",
+      "date": "2026-12-27",
+      "time": "12:30",
+      "home": "Modena",
+      "away": "Palermo",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899479",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "home": "Arezzo",
+      "away": "Vicenza",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899477",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "home": "Catanzaro",
+      "away": "Empoli",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899475",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "home": "Cremonese",
+      "away": "Ascoli",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899470",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "home": "Entella",
+      "away": "Benevento",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899474",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "home": "Mantova",
+      "away": "Padova",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899471",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
       "id": "espn-401899476",
       "date": "2026-12-27",
       "time": "17:15",
       "home": "Cesena",
       "away": "Pisa",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899472",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "home": "Sampdoria",
+      "away": "Verona",
       "competition": "Serie B",
       "status": "STATUS_SCHEDULED"
     },
