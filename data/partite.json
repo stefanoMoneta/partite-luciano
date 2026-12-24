@@ -1,10 +1,10 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-24T21:25:42+01:00",
+  "updatedAt": "2026-12-25T00:19:18+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-30"
+    "from": "2026-12-25",
+    "to": "2026-12-31"
   },
   "matches": [
     {
