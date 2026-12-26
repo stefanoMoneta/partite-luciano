@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-26T17:47:46+01:00",
+  "updatedAt": "2026-12-26T20:14:45+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-26",
@@ -14,7 +14,7 @@
       "home": "Avellino",
       "away": "Juve Stabia",
       "competition": "Serie B",
-      "status": "STATUS_FIRST_HALF"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899473",
