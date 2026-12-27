@@ -1,21 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-26T23:34:38+01:00",
+  "updatedAt": "2026-12-27T03:16:52+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-26",
-    "to": "2027-01-01"
+    "from": "2026-12-27",
+    "to": "2027-01-02"
   },
   "matches": [
-    {
-      "id": "espn-401899478",
-      "date": "2026-12-26",
-      "time": "17:15",
-      "home": "Avellino",
-      "away": "Juve Stabia",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401899473",
       "date": "2026-12-27",
@@ -95,6 +86,51 @@
       "home": "Sampdoria",
       "away": "Verona",
       "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875057",
+      "date": "2027-01-02",
+      "time": "12:30",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875014",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875042",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Torino",
+      "away": "Venezia",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875076",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "home": "Roma",
+      "away": "Frosinone",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874986",
+      "date": "2027-01-02",
+      "time": "20:45",
+      "home": "Monza",
+      "away": "Milan",
+      "competition": "Serie A",
       "status": "STATUS_SCHEDULED"
     },
     {
