@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-27T18:17:39+01:00",
+  "updatedAt": "2026-12-27T20:22:05+01:00",
   "source": "ESPN",
   "window": {
     "from": "2026-12-27",
@@ -77,7 +77,7 @@
       "home": "Cesena",
       "away": "Pisa",
       "competition": "Serie B",
-      "status": "STATUS_HALFTIME"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401899472",
@@ -86,7 +86,7 @@
       "home": "Sampdoria",
       "away": "Verona",
       "competition": "Serie B",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_HALFTIME"
     },
     {
       "id": "espn-401875057",
