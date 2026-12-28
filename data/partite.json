@@ -1,93 +1,12 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-27T23:44:28+01:00",
+  "updatedAt": "2026-12-28T03:41:08+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-27",
-    "to": "2027-01-02"
+    "from": "2026-12-28",
+    "to": "2027-01-03"
   },
   "matches": [
-    {
-      "id": "espn-401899473",
-      "date": "2026-12-27",
-      "time": "12:30",
-      "home": "Modena",
-      "away": "Palermo",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899479",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "home": "Arezzo",
-      "away": "Vicenza",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899477",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "home": "Catanzaro",
-      "away": "Empoli",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899475",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "home": "Cremonese",
-      "away": "Ascoli",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899470",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "home": "Entella",
-      "away": "Benevento",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899474",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "home": "Mantova",
-      "away": "Padova",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899471",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "home": "Sudtirol",
-      "away": "Carrarese",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899476",
-      "date": "2026-12-27",
-      "time": "17:15",
-      "home": "Cesena",
-      "away": "Pisa",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
-    {
-      "id": "espn-401899472",
-      "date": "2026-12-27",
-      "time": "19:30",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "competition": "Serie B",
-      "status": "STATUS_FULL_TIME"
-    },
     {
       "id": "espn-401875057",
       "date": "2027-01-02",
@@ -134,11 +53,65 @@
       "status": "STATUS_SCHEDULED"
     },
     {
+      "id": "espn-401874793",
+      "date": "2027-01-03",
+      "time": "12:30",
+      "home": "Inter",
+      "away": "Sassuolo",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874830",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "home": "Como",
+      "away": "Lecce",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874770",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875020",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "home": "Parma",
+      "away": "Napoli",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875000",
+      "date": "2027-01-03",
+      "time": "20:45",
+      "home": "Bologna",
+      "away": "Juventus",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
       "id": "espn-401899461",
       "date": "2027-01-10",
       "time": "17:15",
       "home": "Pisa",
       "away": "Avellino",
+      "competition": "Serie B",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401899451",
+      "date": "2027-01-16",
+      "time": "19:30",
+      "home": "Palermo",
+      "away": "Pisa",
       "competition": "Serie B",
       "status": "STATUS_SCHEDULED"
     }
