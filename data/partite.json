@@ -1,10 +1,10 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-29T22:40:58+01:00",
+  "updatedAt": "2026-12-30T01:01:55+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-29",
-    "to": "2027-01-04"
+    "from": "2026-12-30",
+    "to": "2027-01-05"
   },
   "matches": [
     {
@@ -94,6 +94,33 @@
       "time": "20:45",
       "home": "Bologna",
       "away": "Juventus",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875126",
+      "date": "2027-01-05",
+      "time": "18:30",
+      "home": "Genoa",
+      "away": "Monza",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875099",
+      "date": "2027-01-05",
+      "time": "18:30",
+      "home": "Venezia",
+      "away": "Roma",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875034",
+      "date": "2027-01-05",
+      "time": "20:45",
+      "home": "Milan",
+      "away": "Fiorentina",
       "competition": "Serie A",
       "status": "STATUS_SCHEDULED"
     },
