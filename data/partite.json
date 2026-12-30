@@ -1,10 +1,10 @@
 {
   "exampleData": false,
-  "updatedAt": "2026-12-30T19:19:31+01:00",
+  "updatedAt": "2026-12-31T00:11:33+01:00",
   "source": "ESPN",
   "window": {
-    "from": "2026-12-30",
-    "to": "2027-01-05"
+    "from": "2026-12-31",
+    "to": "2027-01-06"
   },
   "matches": [
     {
@@ -121,6 +121,51 @@
       "time": "20:45",
       "home": "Milan",
       "away": "Fiorentina",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875070",
+      "date": "2027-01-06",
+      "time": "12:30",
+      "home": "Juventus",
+      "away": "Torino",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875087",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "home": "Frosinone",
+      "away": "Bologna",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401875033",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "home": "Lecce",
+      "away": "Parma",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874843",
+      "date": "2027-01-06",
+      "time": "18:00",
+      "home": "Atalanta",
+      "away": "Como",
+      "competition": "Serie A",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "espn-401874778",
+      "date": "2027-01-06",
+      "time": "20:45",
+      "home": "Lazio",
+      "away": "Inter",
       "competition": "Serie A",
       "status": "STATUS_SCHEDULED"
     },
