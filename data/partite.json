@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2027-01-02T04:06:16+01:00",
+  "updatedAt": "2027-01-02T15:19:46+01:00",
   "source": "ESPN",
   "window": {
     "from": "2027-01-02",
@@ -14,7 +14,7 @@
       "home": "Cagliari",
       "away": "Genoa",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401875014",
@@ -23,7 +23,7 @@
       "home": "Fiorentina",
       "away": "Lazio",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401875042",
@@ -32,7 +32,7 @@
       "home": "Torino",
       "away": "Venezia",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401875076",
