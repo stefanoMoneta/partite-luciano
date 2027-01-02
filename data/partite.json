@@ -1,6 +1,6 @@
 {
   "exampleData": false,
-  "updatedAt": "2027-01-02T18:17:11+01:00",
+  "updatedAt": "2027-01-02T20:48:24+01:00",
   "source": "ESPN",
   "window": {
     "from": "2027-01-02",
@@ -41,7 +41,7 @@
       "home": "Roma",
       "away": "Frosinone",
       "competition": "Serie A",
-      "status": "STATUS_FIRST_HALF"
+      "status": "STATUS_FULL_TIME"
     },
     {
       "id": "espn-401874986",
@@ -50,7 +50,7 @@
       "home": "Monza",
       "away": "Milan",
       "competition": "Serie A",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FIRST_HALF"
     },
     {
       "id": "espn-401874793",
